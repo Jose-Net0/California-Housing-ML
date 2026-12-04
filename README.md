@@ -2,7 +2,21 @@
 
 Projeto completo de aprendizado supervisionado (regressão) para estimar o valor mediano de imóveis residenciais por distrito censitário na Califórnia, estruturado de ponta a ponta desde a exploração dos dados até o ajuste de hiperparâmetros, análise de erros e serialização do pipeline final.
 
-> **Referência metodológica:** Capítulo 2 de *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* (Aurélien Géron).
+---
+
+## Contexto Acadêmico e Autoria
+
+Projeto desenvolvido na disciplina **Inteligência Artificial e Computacional**, sob orientação do **Prof. Gustavo Prado**, tendo como referência metodológica o Capítulo 2 de *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* (Aurélien Géron).
+
+O notebook está organizado com divisão clara entre o roteiro base de aula e o desenvolvimento autoral:
+
+- **Parte I — Estudo Guiado em Aula (Seções 0 a 13):** roteiro prático conduzido em sala pelo Prof. Gustavo Prado cobrindo preparação dos dados, divisão treino/teste, `Pipeline` no Scikit-Learn, validação cruzada e avaliação final, incluindo a redação própria do relatório técnico na **Seção 11**.
+- **Parte II — Desafios Complementares de Implementação *(Desenvolvimento Autoral)*:**
+  - **Desafio 1 (Engenharia de Atributos):** implementação de transformador customizado com `bedrooms_per_room` e avaliação comparativa via validação cruzada.
+  - **Desafio 2 (Amostragem Estratificada):** comparação quantitativa entre amostragem aleatória, por hash de ID (`crc32`) e estratificada (`StratifiedShuffleSplit`).
+  - **Desafio 3 (Ajuste de Hiperparâmetros):** busca expandida com `RandomizedSearchCV` no `RandomForestRegressor`, reduzindo o RMSE de validação cruzada para **US$ 49.879,84**.
+  - **Desafio 4 (Análise de Erros):** investigação dos 10 maiores resíduos fora da amostra (`cross_val_predict`) e análise do impacto do teto censitário de US$ 500.001.
+- **Parte III & Conclusões Finais *(Desenvolvimento Autoral)*:** discussão conceitual sobre aprendizado supervisionado, prevenção de *data leakage*, MAE vs. RMSE, `Pipeline` e *overfitting*, além da síntese executiva dos resultados.
 
 ---
 
@@ -62,7 +76,6 @@ California-Housing-ML/
 │   └── .gitkeep                    # Pasta onde o pipeline treinado (.joblib) é salvo localmente
 ├── Projeto_ML_California.ipynb     # Notebook principal com código, gráficos e análises
 ├── requirements.txt                # Dependências Python do projeto
-├── LICENSE                         # Licença MIT
 └── README.md                       # Documentação do projeto
 ```
 
@@ -119,6 +132,8 @@ California-Housing-ML/
 
 ---
 
-## Licença
+## Créditos e Referências
 
-Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+- **Disciplina:** Inteligência Artificial e Computacional — **Prof. Gustavo Prado**
+- **Bibliografia e Dataset:** Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* ([repositório oficial](https://github.com/ageron/handson-ml))
+- Repositório disponibilizado para fins educacionais e de portfólio acadêmico.
