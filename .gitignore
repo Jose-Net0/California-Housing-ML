@@ -1,0 +1,26 @@
+# Ambientes virtuais e variáveis sensíveis
+.venv/
+.venv*/
+venv/
+env/
+.env
+.env.*
+
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Cache e artefatos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Modelos treinados pesados (gerados localmente pelo notebook)
+models/*.joblib
+models/*.pkl
+
+# Arquivos de sistema operacional e editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
