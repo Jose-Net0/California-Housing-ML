@@ -137,7 +137,3 @@ California-Housing-ML/
 - **Disciplina:** Inteligência Artificial e Computacional — **Prof. Gustavo Prado**
 - **Bibliografia e Dataset:** Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* ([repositório oficial](https://github.com/ageron/handson-ml))
 - Repositório disponibilizado para fins educacionais e de portfólio acadêmico.
-
-## Alguma Coisa
-
-- Teste de comandos do git
